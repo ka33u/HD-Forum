@@ -1,0 +1,9 @@
+{
+  "name": "nodebb-plugin-tongpin-oidc",
+  "version": "1.0.0",
+  "private": true,
+  "description": "研发管理论坛企业身份认证",
+  "main": "library.cjs",
+  "dependencies": { "openid-client": "6.9.1" },
+  "nbbpm": { "compatibility": "^4.16.9" }
+}

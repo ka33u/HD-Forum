@@ -1,0 +1,36 @@
+{
+  "id": "nodebb-plugin-tongpin-privacy",
+  "name": "研发管理论坛 · 内部资料权限",
+  "library": "./library.cjs",
+  "hooks": [
+    {
+      "hook": "static:app.load",
+      "method": "mount",
+      "priority": 0
+    },
+    {
+      "hook": "filter:category.create",
+      "method": "newCategory"
+    },
+    {
+      "hook": "action:messaging.save",
+      "method": "indexMessage"
+    },
+    {
+      "hook": "action:messaging.edit",
+      "method": "indexMessage"
+    },
+    {
+      "hook": "filter:sockets.sessionId",
+      "method": "allowGuestSocket"
+    },
+    {
+      "hook": "action:category.create",
+      "method": "closeNewCategory"
+    },
+    {
+      "hook": "action:user.banned",
+      "method": "revokeCredentials"
+    }
+  ]
+}

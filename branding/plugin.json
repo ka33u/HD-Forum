@@ -1,0 +1,7 @@
+{
+  "id": "nodebb-plugin-tongpin-brand",
+  "name": "研发管理论坛 · 外观",
+  "description": "员工社区的登录页、工作区与品牌资源。",
+  "staticDirs": { "static": "public" },
+  "css": ["public/forum.css"]
+}

@@ -1,0 +1,9 @@
+{
+  "issuer": "https://identity.example.org/realms/employees",
+  "clientId": "internal-forum",
+  "clientSecret": "replace-in-private-file",
+  "tokenEndpointAuthMethod": "client_secret_basic",
+  "accounts": [
+    { "sub": "employee-stable-subject", "uid": 2 }
+  ]
+}

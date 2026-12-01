@@ -1,0 +1,8 @@
+{
+  "name": "nodebb-plugin-tongpin-privacy",
+  "version": "1.0.0",
+  "private": true,
+  "license": "GPL-3.0-only",
+  "main": "library.cjs",
+  "nbbpm": { "compatibility": "^4.16.9" }
+}

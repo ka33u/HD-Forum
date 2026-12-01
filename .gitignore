@@ -1,0 +1,5 @@
+.local/
+upstream/
+.DS_Store
+__pycache__/
+dist/

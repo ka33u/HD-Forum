@@ -1,0 +1,18 @@
+[Unit]
+Description=研发管理论坛 PostgreSQL
+After=network.target
+
+[Service]
+Type=forking
+User=tongpin
+Group=tongpin
+Environment=PATH=/usr/lib/postgresql/16/bin:/usr/local/bin:/usr/bin:/bin
+UMask=0077
+PIDFile=/srv/tongpin/.local/postgres/postmaster.pid
+ExecStart=/usr/bin/env pg_ctl -D /srv/tongpin/.local/postgres -l /srv/tongpin/.local/postgres.log -w start
+ExecStop=/usr/bin/env pg_ctl -D /srv/tongpin/.local/postgres -m fast -w stop
+TimeoutStopSec=120
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target

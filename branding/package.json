@@ -1,0 +1,9 @@
+{
+  "name": "nodebb-plugin-tongpin-brand",
+  "version": "1.0.0",
+  "private": true,
+  "description": "研发管理论坛中文外观与 Harmony 页面布局",
+  "main": "index.cjs",
+  "nbbpm": { "compatibility": "^4.16.9" },
+  "license": "GPL-3.0-only"
+}

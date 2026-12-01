@@ -1,0 +1,13 @@
+{
+  "id": "nodebb-plugin-tongpin-oidc",
+  "name": "研发管理论坛 · 企业身份认证",
+  "library": "library.cjs",
+  "hooks": [
+    {
+      "hook": "filter:auth.init",
+      "method": "strategies"
+    }
+  ],
+  "languages": "languages",
+  "defaultLang": "zh-CN"
+}

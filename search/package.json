@@ -1,0 +1,7 @@
+{
+  "name": "nodebb-plugin-tongpin-search",
+  "version": "1.0.0",
+  "private": true,
+  "main": "library.cjs",
+  "nbbpm": { "compatibility": "^4.16.9" }
+}

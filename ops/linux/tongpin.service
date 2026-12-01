@@ -1,0 +1,22 @@
+[Unit]
+Description=研发管理论坛
+After=network-online.target tongpin-db.service
+Requires=tongpin-db.service
+
+[Service]
+User=tongpin
+Group=tongpin
+WorkingDirectory=/srv/tongpin/upstream
+EnvironmentFile=/srv/tongpin/.local/service.env
+Environment=NODE_ENV=production
+Environment=bind_address=127.0.0.1
+Environment=trust_proxy=true
+ExecStart=/usr/bin/env node loader.js --daemon=false --silent=false
+Restart=on-failure
+RestartSec=4
+UMask=0077
+NoNewPrivileges=yes
+PrivateTmp=yes
+
+[Install]
+WantedBy=multi-user.target

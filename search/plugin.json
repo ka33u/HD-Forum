@@ -1,0 +1,14 @@
+{
+  "id": "nodebb-plugin-tongpin-search",
+  "name": "研发管理论坛 · 中文检索",
+  "description": "为中文主题、正文和聊天消息建立可检索的词项。",
+  "library": "library.cjs",
+  "hooks": [
+    { "hook": "filter:search.indexTopics", "method": "index" },
+    { "hook": "filter:search.indexPosts", "method": "index" },
+    { "hook": "filter:search.indexMessages", "method": "index" },
+    { "hook": "filter:search.query", "method": "query", "priority": 1 },
+    { "hook": "filter:topic.search", "method": "topic", "priority": 1 },
+    { "hook": "filter:messaging.searchMessages", "method": "query", "priority": 1 }
+  ]
+}
